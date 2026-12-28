@@ -1,0 +1,7 @@
+.illustration {
+  width: 100%;
+  fill: none;
+  stroke: var(--color-text);
+  stroke-linejoin: round;
+  stroke-width: 1.75;
+}

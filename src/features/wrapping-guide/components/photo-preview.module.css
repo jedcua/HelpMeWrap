@@ -1,0 +1,7 @@
+.photo {
+  width: 100%;
+  max-height: 45dvh;
+  border-radius: var(--radius-large);
+  background: var(--color-paper);
+  object-fit: contain;
+}

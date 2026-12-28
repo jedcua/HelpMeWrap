@@ -1,0 +1,43 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 32rem;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding: max(var(--space-2), env(safe-area-inset-top))
+    max(var(--space-4), env(safe-area-inset-right)) max(var(--space-6), env(safe-area-inset-bottom))
+    max(var(--space-4), env(safe-area-inset-left));
+  /* A node at the edge of a photo must not make the page scroll to the side. */
+  overflow-x: clip;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.75rem;
+}
+
+.brand {
+  color: var(--color-ribbon);
+  font-weight: 750;
+}
+
+.back {
+  min-height: 2.75rem;
+  padding-inline: var(--space-4);
+  border: 0;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  outline: none;
+}

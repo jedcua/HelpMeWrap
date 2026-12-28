@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+
+  --color-background: #eef3ec;
+  --color-surface: #ffffff;
+  --color-text: #17342a;
+  --color-text-muted: #52675e;
+  --color-border: #cbd8cd;
+  --color-primary: #1f4a3a;
+  --color-on-primary: #ffffff;
+  --color-ribbon: #c93a2a;
+  --color-paper: #d5e4d3;
+  --color-wrap: #9cc7a4;
+  --color-wrap-back: #f5efdf;
+  --color-item: #e5b06b;
+  --color-error-background: #fbe6e2;
+  --color-error-text: #8c2115;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  --radius-small: 0.5rem;
+  --radius-large: 1rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 1.875rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.0625rem;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ribbon);
+  outline-offset: 2px;
+}

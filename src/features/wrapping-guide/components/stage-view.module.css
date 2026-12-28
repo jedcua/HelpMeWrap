@@ -1,0 +1,46 @@
+.frame {
+  overflow: hidden;
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+}
+
+.canvas {
+  position: relative;
+  height: 40dvh;
+  min-height: 14rem;
+}
+
+.compact {
+  height: 33dvh;
+}
+
+.canvas canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  cursor: grab;
+}
+
+.message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  padding: var(--space-4);
+  color: var(--color-text-muted);
+  text-align: center;
+  place-items: center;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.75rem;
+  padding-left: var(--space-4);
+}
+
+.caption {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.3;
+}

@@ -1,0 +1,17 @@
+.label {
+  position: relative;
+}
+
+.label:focus-within {
+  outline: 3px solid var(--color-ribbon);
+  outline-offset: 2px;
+}
+
+/* The input stays in the page so that keyboards and screen readers can use it. */
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

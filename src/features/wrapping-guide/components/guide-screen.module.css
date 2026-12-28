@@ -1,0 +1,41 @@
+.screen {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.summary {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.facts dd::first-letter {
+  text-transform: uppercase;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-4);
+  border-block: 1px solid var(--color-border);
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.facts dt {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+}
+
+.facts dd {
+  font-weight: 650;
+  text-align: right;
+}
+
+.section {
+  display: grid;
+  gap: var(--space-3);
+}

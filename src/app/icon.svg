@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>HelpMeWrap</title>
+  <rect width="64" height="64" rx="14" fill="#1f4a3a"/>
+  <rect x="14" y="27" width="36" height="25" rx="2" fill="#eef3ec"/>
+  <path d="M32 27v25M14 38h36" stroke="#d6402f" stroke-width="5"/>
+  <path d="M32 26c-4-12-16-12-15-5 1 5 9 5 15 5Zm0 0c4-12 16-12 15-5-1 5-9 5-15 5Z" fill="none" stroke="#d6402f" stroke-width="4" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,50 @@
+.page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.progress {
+  width: 100%;
+  height: 0.5rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-small);
+  appearance: none;
+  background: var(--color-paper);
+}
+
+.progress::-webkit-progress-bar {
+  background: var(--color-paper);
+}
+
+.progress::-webkit-progress-value {
+  background: var(--color-ribbon);
+}
+
+.progress::-moz-progress-bar {
+  background: var(--color-ribbon);
+}
+
+.content {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: var(--space-3);
+}
+
+.count {
+  color: var(--color-text-muted);
+}
+
+/* The buttons stay in the same position on all pages. */
+.navigation {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  padding-block: var(--space-3) max(var(--space-3), env(safe-area-inset-bottom));
+  background: var(--color-background);
+}

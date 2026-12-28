@@ -1,0 +1,37 @@
+.handle {
+  position: absolute;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  place-items: center;
+  touch-action: none;
+  transform: translate(-50%, -50%);
+}
+
+.handle::before {
+  border: 3px solid var(--color-ribbon);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+  content: "";
+}
+
+.horizontal {
+  cursor: ew-resize;
+}
+
+.horizontal::before {
+  width: 0.875rem;
+  height: 2rem;
+}
+
+.vertical {
+  cursor: ns-resize;
+}
+
+.vertical::before {
+  width: 2rem;
+  height: 0.875rem;
+}

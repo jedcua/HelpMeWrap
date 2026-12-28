@@ -1,0 +1,51 @@
+.sides {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+  border: 0;
+}
+
+.legend,
+.input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.side {
+  position: relative;
+  display: grid;
+  min-width: 2.75rem;
+  min-height: 2.5rem;
+  padding-inline: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  font-size: 0.9375rem;
+  cursor: pointer;
+  place-items: center;
+}
+
+.side:has(:checked) {
+  border-color: var(--color-ribbon);
+  font-weight: 650;
+}
+
+.side:focus-within {
+  outline: 3px solid var(--color-ribbon);
+  outline-offset: 2px;
+}
+
+.note {
+  align-self: center;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+}

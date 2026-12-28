@@ -1,0 +1,38 @@
+.list {
+  padding-inline: var(--space-4);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+}
+
+.list li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+.material {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3rem;
+  padding-block: var(--space-2);
+}
+
+.material input {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--color-primary);
+}
+
+.name {
+  flex: 1;
+}
+
+.material:has(:checked) .name {
+  text-decoration: line-through;
+}
+
+.amount {
+  max-width: 50%;
+  color: var(--color-text-muted);
+  text-align: right;
+}

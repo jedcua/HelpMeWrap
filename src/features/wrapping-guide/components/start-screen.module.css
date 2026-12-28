@@ -1,0 +1,46 @@
+.screen {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.intro {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.illustration {
+  width: min(100%, 20rem);
+  margin: 0 auto var(--space-4);
+}
+
+.description,
+.hint,
+.desktopHint {
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.hint,
+.desktopHint {
+  font-size: 0.9375rem;
+}
+
+/* Show this hint only on devices with a mouse. */
+.desktopHint {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .desktopHint {
+    display: block;
+  }
+}
