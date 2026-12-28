@@ -21,11 +21,7 @@ export function ShapeScreen({ answer, onChange, onNext, onUseBox, ...page }: Sha
     <WizardPage
       {...page}
       title="Select the shape"
-      nextButton={
-        <Button disabled={choice === null || mustUseBox} onClick={onNext}>
-          Next
-        </Button>
-      }
+      onNext={choice === null || mustUseBox ? undefined : onNext}
     >
       <fieldset className={styles.choices}>
         <legend className={styles.legend}>Shape of the item</legend>

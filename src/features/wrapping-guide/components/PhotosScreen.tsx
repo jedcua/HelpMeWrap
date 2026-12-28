@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import { ErrorMessage } from "@/components/ErrorMessage";
 import { IconButton } from "@/components/IconButton";
 import type { Captures, ItemModel } from "../client/use-wrapping-wizard";
@@ -59,11 +58,7 @@ export function PhotosScreen({
           onSelect={onSelectView}
         />
       }
-      nextButton={
-        <Button disabled={missingViews.length > 0} onClick={onNext}>
-          Next
-        </Button>
-      }
+      onNext={missingViews.length > 0 ? undefined : onNext}
     >
       <fieldset className={styles.sides}>
         <legend className={styles.legend}>Side of the item</legend>

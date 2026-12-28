@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import type { Capture } from "../client/use-wrapping-wizard";
 import type { Size } from "../model/geometry";
 import type { BottleForm, Shape, ShapeSide, View } from "../model/shapes";
@@ -46,7 +45,8 @@ export function FitScreen({
           onBottleChange={onBottleChange}
         />
       }
-      nextButton={<Button onClick={onDone}>Done</Button>}
+      onNext={onDone}
+      nextLabel="Done"
     >
       <p>{fitTipOf(frameShape, isRequired)}</p>
     </WizardPage>

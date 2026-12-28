@@ -6,12 +6,13 @@
 
 .canvas {
   position: relative;
-  height: 40dvh;
+  /* The view fills the screen, less 27rem for the navigation, text, and controls. */
+  height: clamp(40dvh, 100dvh - 27rem, 32rem);
   min-height: 14rem;
 }
 
 .compact {
-  height: 33dvh;
+  height: clamp(33dvh, 100dvh - 27rem, 32rem);
 }
 
 .canvas canvas {

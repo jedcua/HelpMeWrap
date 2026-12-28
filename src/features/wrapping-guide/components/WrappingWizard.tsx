@@ -23,8 +23,8 @@ export function WrappingWizard() {
   const { step, captures, model } = wizard;
   const mainRef = useRef<HTMLElement>(null);
   const stepKey = stepKeyOf(step);
-  // The input pages have a "Previous" button instead.
-  const hasBackButton = step.screen === "guide" || step.screen === "steps";
+  // The wizard pages have their own navigation row, and use the space for the visual.
+  const hasHeader = step.screen === "start" || step.screen === "guide";
 
   // Each screen starts at the top, and screen readers start at the new content.
   // biome-ignore lint/correctness/useExhaustiveDependencies: The step is the trigger.
@@ -109,6 +109,7 @@ export function WrappingWizard() {
             steps={guide.steps}
             item={layDown(model.item)}
             photos={model.photos}
+            onBack={wizard.goBack}
             onRestart={wizard.restart}
           />
         );
@@ -121,14 +122,16 @@ export function WrappingWizard() {
 
   return (
     <div className={styles.layout}>
-      <header className={styles.header}>
-        <span className={styles.brand}>HelpMeWrap</span>
-        {hasBackButton && (
-          <button type="button" className={styles.back} onClick={wizard.goBack}>
-            Back
-          </button>
-        )}
-      </header>
+      {hasHeader && (
+        <header className={styles.header}>
+          <span className={styles.brand}>HelpMeWrap</span>
+          {step.screen === "guide" && (
+            <button type="button" className={styles.back} onClick={wizard.goBack}>
+              Back
+            </button>
+          )}
+        </header>
+      )}
       <main key={stepKey} ref={mainRef} tabIndex={-1} className={styles.main}>
         {renderScreen()}
       </main>
